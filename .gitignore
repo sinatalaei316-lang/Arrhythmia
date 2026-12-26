@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+# Keep raw health datasets and identifiers out of public GitHub
+arrhythmia_dataset.xlsx
+arrhythmia.csv
+*.xlsx
+*.xls
