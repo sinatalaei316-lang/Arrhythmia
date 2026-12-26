@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+
+# Keep private/raw datasets out of GitHub
+arrhythmia.csv
+*.xlsx
+*.xls
+
+# Local training artifacts (the ONNX export can be committed separately)
+models/*.joblib
+models/*.pkl
